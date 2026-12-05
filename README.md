@@ -1,6 +1,6 @@
 
 # HPCL Fire & Safety Inspection Management System
-## 18. Application Screenshots
+## Application Screenshots
 
 ### Login Page
 ![Login Page](Login.png)
