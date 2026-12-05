@@ -91,69 +91,52 @@ The overall application workflow is explained below:
 ```text
               Employee Login
                     |
-                    v
              Home Page / My Tasks
                     |
-                    v
           Select Inspection Form
                     |
-                    v
           Load Form Configuration
                     |
-                    v
            Display Dynamic Form
                     |
-                    v
          Enter Inspection Details
                     |
               +-----+-----+
               |           |
-              v           v
              Save       Submit
               |           |
-              v           v
           Saved/Draft  Submitted
               |           |
-              v           v
        Reopen and Edit  View Record
               |           |
               +-----+-----+
                     |
-                    v
        Inspection Transactions
 ```
 
 ### Transaction Lifecycle
 **Step 1: Select Inspection Form**
-
 The employee opens the Home Page / My Tasks section and selects the required inspection form.
 
 **Step 2: Load Form Configuration**
-
 The frontend sends the selected form ID to the backend. Spring Boot retrieves the corresponding form information, sections, and field configurations from the database.
 
 **Step 3: Display Dynamic Form**
-
 The backend returns the form configuration through a REST API. React uses the returned information to generate the form dynamically.
 
 **Step 4: Enter Inspection Details**
-
 The employee enters the required inspection information, observations, and other configured details.
 
 **Step 5: Save as Draft**
-
 When the employee clicks Save, the application stores the transaction and its entered answers. The transaction remains available for future updates.
 
 **Step 6: Reopen Saved Transaction**
-
 The employee can select a saved transaction from the Inspection Transactions page. The application retrieves the existing transaction and its previously entered answers.
 
 **Step 7: Submit Inspection**
-
 After completing the inspection, the employee clicks Submit. The application validates mandatory fields and updates the transaction status to Submitted.
 
 **Step 8: View Inspection History**
-
 Saved and submitted transactions can be accessed through the Inspection Transactions dashboard, subject to application permissions.
 
 ---
