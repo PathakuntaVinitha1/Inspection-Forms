@@ -9,20 +9,10 @@
 ![My Tasks](AllForms.png)
 
 ### Inspection Form
-![Inspection Form](Inspection Form.png)
+![Inspection Form](InspectionForm.png)
 
 ### Inspection Records
-![Inspection Records](Inspection Records.png)
-
-
-## Application Screenshots
-
-<p align="center">
-  <img src="Login.png" width="30%" alt="Login Page"/>
-  <img src="AllForms.png" width="30%" alt="Task Page"/>
-  <img src="Inspection Form.png" width="30%" alt="Inspection Form"/>
-  <img src="Inspection Records.png" width="30%" alt="Inspection Records"/>
-</p>
+![Inspection Records](InspectionRecords.png)
 
 ## 1. Project Overview
 The **HPCL Fire & Safety Inspection Management System** is a web-based application developed to digitalize the Fire & Safety inspection process at Hindustan Petroleum Corporation Limited (HPCL). Traditionally, Fire & Safety inspections are recorded using physical forms and maintained as paper-based documents. Managing these records manually can make it difficult to store, search, retrieve, and maintain inspection history.This application replaces the manual inspection-recording process with a centralized digital platform. It allows employees to select inspection forms, enter inspection details, save incomplete inspections as drafts, submit completed inspections, and retrieve previously created inspection transactions.The application follows a **dynamic form-generation approach**, where form definitions, sections, fields, field types, and options are maintained in the database. Based on this configuration, the frontend automatically generates the corresponding inspection form.Each inspection activity is maintained as a separate transaction. Employees can use the same inspection form multiple times without overwriting previously created inspection records.
